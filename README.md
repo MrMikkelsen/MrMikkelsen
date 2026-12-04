@@ -10,7 +10,7 @@
 
 - 👨‍💻 Computer Science interests: **C/C++, Optimising Compilers, Multicore Programming, FPGAs, Computer Architecture**
 
-- 🧮 Mathematics interests: ** Mathematical Statistics, Machine Learning, Optimization, Game Theory**
+- 🧮 Mathematics interests: **Mathematical Statistics, Machine Learning, Optimization, Game Theory**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
