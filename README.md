@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Victor</h1>
-<h3 align="center">Student at LTH in Computer Science and Engineering</h3>
+<h3 align="center">Student at LTH in Engineering Mathematics and Computer Science</h3>
 
 
 - 👨‍💻 Public projects available at [https://github.com/MrMikkelsen](https://github.com/MrMikkelsen)
