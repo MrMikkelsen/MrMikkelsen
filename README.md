@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Victor</h1>
+<h1 align="center">Hello World 🌎, I'm Victor</h1>
 <h3 align="center">Student at LTH in Engineering Mathematics and Computer Science</h3>
 
 
@@ -8,7 +8,9 @@
   
 - 📫 How to reach me **victor.e.mikkelsen@gmail.com**
 
-- 🔭 I am especially interested in **C/C++, Optimising Compilers, and FPGAs**
+- 👨‍💻 Computer Science interests: **C/C++, Optimising Compilers, Multicore Programming, FPGAs, Computer Architecture**
+
+- 🧮 Mathematics interests: ** Mathematical Statistics, Machine Learning, Optimization, Game Theory**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
